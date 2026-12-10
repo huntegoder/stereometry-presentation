@@ -9,11 +9,30 @@
 @media(min-width:1350px){.copy p{font-size:clamp(1.3rem,1.55vw,1.85rem)}}
 @media(max-width:800px){.wrap{width:92%}.hero,.layout{grid-template-columns:1fr}.hero{gap:22px}.hero h1{font-size:clamp(3.1rem,10vw,5.5rem)}.hero h1 br{display:none}.art{height:250px}.choices{grid-template-columns:1fr;gap:0}.choice{padding:14px 3px}.decktop{margin-bottom:12px}.board{height:clamp(240px,38vh,410px)}.layout{gap:16px}.controls{flex-wrap:wrap}.keyhint{display:none}header{min-height:58px}.copy p{line-height:1.55}.board-tools{bottom:6px;right:6px}}
 @media(max-width:400px){.controls button{font-size:.86rem}.stepnav{gap:1px}.stepnav button{width:16px}.hero h1{letter-spacing:-.04em}.brand{gap:5px}}
+
+.home .hero{background:#eff1e7;color:#172a31;border-radius:18px;padding:clamp(24px,4.8vw,70px);gap:3%;grid-template-columns:1.05fr 1fr;position:relative}
+.home .kicker{color:#376355;letter-spacing:.04em}
+.home .hero h1{font-size:clamp(2.7rem,5.3vw,6rem);line-height:1.17;letter-spacing:-.045em}
+.home .hero h1 span{color:#31695d}
+.home .intro{color:#3d5154;font-size:clamp(1.05rem,1.5vw,1.45rem);max-width:26em}
+.home .primary{background:#183c35;border-color:#183c35;color:#f5f7ed}
+.home .art{border-radius:50% 50% 12px 12px;background-color:#203448;height:clamp(280px,43vh,520px)}
+.home .art-label{left:0;right:0;text-align:center;font-size:.8rem}
+.thanks{min-height:calc(100svh - 78px);display:grid;align-content:center;justify-items:center;text-align:center;gap:22px;padding:40px 0}
+.thanks h1{margin:0;line-height:1.25;font-size:clamp(2.1rem,6.6vw,7rem);letter-spacing:-.04em}
+.thanks h1 span{display:block;color:var(--lime)}
+.thanks svg{width:112px;height:76px}
+.thanks nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+@media(max-width:800px){.home .hero{grid-template-columns:1fr;gap:26px}.home .hero h1 br{display:block}.home .art{height:235px;border-radius:120px 120px 12px 12px}.home .hero h1{font-size:clamp(2.1rem,7vw,3.7rem)}}
 </style>
 </head><body><div class="wrap"><header><a class="brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 31 18 3 36 29 21 36 4 31 18 3 21 36 36 29 4 31" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>სტერეომეტრია</a><button id="fullscreen" type="button">სრული ეკრანი</button></header>
-<main><section class="home" id="home"><div class="hero"><div><p class="kicker">მათემატიკის პრეზენტაცია</p><h1>სამი ამოცანა<br> <span>სივრცეში</span></h1><p class="intro">ექვსი წერტილი ერთ სფეროზე, ექვსი სიბრტყე ერთ წერტილში და სამი წერტილი ერთ წრფეზე.</p><button class="primary" id="start">პრეზენტაციის დაწყება</button></div><div class="art"><svg id="coverFig" viewBox="0 0 600 440" aria-label="ტეტრაედრი, წიბოების შუა წერტილები და მათზე გამავალი სფერო" role="img"></svg><span class="art-label">გადაათრიეთ მოდელის დასატრიალებლად</span></div></div><nav class="choices" id="choices" aria-label="ამოცანები"></nav></section>
+<main><section class="home" id="home"><div class="hero"><div><p class="kicker">მათემატიკის პრეზენტაცია</p><h1>სივრცული<br> <span>გეომეტრია</span></h1><p class="intro">რა აკავშირებს ტეტრაედრის წიბოების შუა წერტილებს? კვლევა ამ კითხვით დავიწყოთ.</p><button class="primary" id="start">პრეზენტაციის დაწყება</button></div><div class="art"><svg id="coverFig" viewBox="0 0 600 440" aria-label="ტეტრაედრი, წიბოების შუა წერტილები და მათზე გამავალი სფერო" role="img"></svg><span class="art-label">გადაათრიეთ მოდელის დასატრიალებლად</span></div></div><nav class="choices" id="choices" aria-label="ამოცანები"></nav></section>
 <section id="deck" class="deck" hidden><div class="decktop"><div><span id="which" class="eyebrow"></span><h1 id="title"></h1></div></div><div class="layout"><div class="board"><svg id="figure" viewBox="0 0 600 440" role="img" tabindex="0" aria-label="სივრცული ნახაზი; გადასატრიალებლად გადაათრიეთ ან გამოიყენეთ ისრები ნახაზზე ფოკუსის დროს"></svg><div class="board-tools"><button id="minus" aria-label="დაპატარავება" title="დაპატარავება">−</button><button id="plus" aria-label="გადიდება" title="გადიდება">+</button><button id="reset" aria-label="საწყისი ხედი" title="საწყისი ხედი">↺</button></div></div><article class="copy" aria-live="polite" id="copy"></article></div><nav class="controls" aria-label="პრეზენტაციის მართვა"><button id="back">უკან</button><div id="steps" class="stepnav"></div><span class="keyhint">კლავიატურა · ← →</span><button id="next" class="primary"></button></nav></section>
-<section class="ending" id="end" hidden><p class="kicker">შეჯამება</p><h1>სამი დამტკიცება</h1><ol><li>ორი მართკუთხედის საერთო დიაგონალმა სფეროს ცენტრი მოგვცა.</li><li>ცენტრალურმა სიმეტრიამ ექვსი სიბრტყის საერთო წერტილი გვაპოვნინა.</li><li>ორი სიბრტყის გადაკვეთის წრფეზე სამივე წერტილი აღმოჩნდა.</li></ol><button class="primary" id="homeBtn">ამოცანების სიაში დაბრუნება</button> <button id="endBack">უკან</button></section></main></div>
+<section class="ending" id="end" hidden><p class="kicker">შეჯამება</p><h1>სამი დამტკიცება</h1><ol><li>ორი მართკუთხედის საერთო დიაგონალმა სფეროს ცენტრი მოგვცა.</li><li>ცენტრალურმა სიმეტრიამ ექვსი სიბრტყის საერთო წერტილი გვაპოვნინა.</li><li>ორი სიბრტყის გადაკვეთის წრფეზე სამივე წერტილი აღმოჩნდა.</li></ol><button id="endBack">უკან</button> <button class="primary" id="finish">ბოლო სლაიდი</button></section>
+<section id="thanks" class="thanks" aria-labelledby="thanksTitle" hidden>
+<svg viewBox="0 0 112 76" fill="none" aria-hidden="true"><path d="M8 58 49 7 104 54 55 69 8 58 104 54 M49 7 55 69" stroke="#91d7ff" stroke-width="1.5"/><circle cx="49" cy="7" r="4" fill="#cfed8b"/><circle cx="55" cy="69" r="3" fill="#cfed8b"/></svg>
+<h1 id="thanksTitle">მადლობა <span>ყურადღებისთვის</span></h1>
+<nav aria-label="დასასრულის ნავიგაცია"><button id="thanksBack">შეჯამებაზე დაბრუნება</button><button id="homeBtn">თავიდან დაწყება</button></nav></section></main></div>
 <script>
 'use strict';
 const tasks = [
@@ -63,7 +82,7 @@ let task=0,step=0,screen='home',yaw,pitch,zoom;
 const defaultAngles=[[-.73,.43],[-.52,.35],[-.67,.61]];
 function resetView(){[yaw,pitch]=defaultAngles[screen==='home'?0:task];zoom=1}
 function draw(){
- const cover=screen==='home'; if(screen==='end')return;
+ const cover=screen==='home'; if(screen==='end'||screen==='thanks')return;
  const index=cover?0:task,v=models[index],svg=$(cover?'coverFig':'figure');
  const center=[[-.18,0,.12],[0,-.05,0],[-.30,-.1,.25]][index],scale=[165,159,132][index]*zoom;
  const project=p=>{
@@ -138,14 +157,14 @@ function draw(){
  svg.innerHTML=out;
 }
 function go(t,s=0){location.hash='p'+(t+1)+'-'+s}
-function forward(){if(screen==='home')go(0);else if(screen==='deck'){if(step+1<tasks[task].pages.length)go(task,step+1);else if(task<2)go(task+1);else location.hash='end'}}
-function previous(){if(screen==='end')go(2,4);else if(screen==='deck'){if(step>0)go(task,step-1);else if(task>0)go(task-1,tasks[task-1].pages.length-1);else location.hash='home'}}
+function forward(){if(screen==='end')location.hash='thanks';else if(screen==='home')go(0);else if(screen==='deck'){if(step+1<tasks[task].pages.length)go(task,step+1);else if(task<2)go(task+1);else location.hash='end'}}
+function previous(){if(screen==='thanks')location.hash='end';else if(screen==='end')go(2,4);else if(screen==='deck'){if(step>0)go(task,step-1);else if(task>0)go(task-1,tasks[task-1].pages.length-1);else location.hash='home'}}
 function render(){
  const oldTask=task,oldScreen=screen,m=/^#p([1-3])-(\d+)$/.exec(location.hash);
- screen=location.hash==='#end'?'end':m?'deck':'home';
+ screen=location.hash==='#thanks'?'thanks':location.hash==='#end'?'end':m?'deck':'home';
  if(screen==='deck'){task=Number(m[1])-1;step=Math.min(Number(m[2]),tasks[task].pages.length-1)}
  if(screen==='home'||oldTask!==task||oldScreen!==screen||!Number.isFinite(zoom))resetView();
- for(const id of ['home','deck','end'])$(id).hidden=id!==screen;
+ for(const id of ['home','deck','end','thanks'])$(id).hidden=id!==screen;
  if(screen==='deck'){
   const item=tasks[task],p=item.pages[step];
   $('title').textContent=item.title;$('which').textContent='ამოცანა '+(task+1)+' / 3';
@@ -156,7 +175,7 @@ function render(){
  draw();window.scrollTo(0,0);
 }
 $('choices').innerHTML=tasks.map((t,i)=>'<a class="choice" href="#p'+(i+1)+'-0"><span><small>ამოცანა '+(i+1)+'</small><b aria-hidden="true">'+t.symbol+'</b></span><strong>'+t.title+'</strong></a>').join('');
-$('start').onclick=forward;$('next').onclick=forward;$('back').onclick=previous;$('endBack').onclick=previous;$('homeBtn').onclick=()=>location.hash='home';
+$('start').onclick=forward;$('next').onclick=forward;$('back').onclick=previous;$('endBack').onclick=previous;$('finish').onclick=forward;$('thanksBack').onclick=previous;$('homeBtn').onclick=()=>location.hash='home';
 $('minus').onclick=()=>{zoom=Math.max(.6,zoom/1.15);draw()};$('plus').onclick=()=>{zoom=Math.min(1.8,zoom*1.15);draw()};$('reset').onclick=()=>{resetView();draw()};
 for(const id of ['figure','coverFig']){
  const fig=$(id);let last=null;
