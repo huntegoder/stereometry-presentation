@@ -5,34 +5,50 @@
 <title>სტერეომეტრია · სამი ამოცანა სივრცეში</title>
 <style>
 :root{--bg:#131c28;--panel:#1b293a;--fg:#f5f6ed;--muted:#b9c5ce;--line:#394757;--lime:#cfed8b;--blue:#91d7ff;--rose:#ffaca3;color-scheme:dark;font-family:"DejaVu Sans","Sylfaen",sans-serif;color:var(--fg);background:var(--bg)}
-*{box-sizing:border-box}body{margin:0}button,a{font:inherit;color:inherit}button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:.65rem .95rem;cursor:pointer}button:hover,a:hover{color:var(--lime)}button:focus-visible,a:focus-visible,svg:focus-visible{outline:3px solid var(--blue);outline-offset:4px}button.primary{background:var(--lime);border-color:var(--lime);color:#172415;font-weight:700}.wrap{width:min(1480px,93%);margin:auto}header{min-height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:700;text-decoration:none;display:flex;align-items:center;gap:12px}.brand svg{width:32px;color:var(--lime)}header button{font-size:.88rem}.home{padding:clamp(28px,5vh,70px) 0 32px}.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:5%;align-items:center}.kicker{color:var(--lime);font-size:.92rem;font-weight:700;margin:0 0 1rem}.hero h1{font-size:clamp(3.6rem,6.8vw,7.6rem);letter-spacing:-.06em;line-height:1.12;margin:0}.hero h1 span{color:var(--lime)}.intro{font-size:clamp(1.05rem,1.6vw,1.38rem);line-height:1.65;max-width:28em;color:var(--muted);margin:1.3em 0}.art,.board{position:relative;isolation:isolate;background-color:var(--panel);background-image:radial-gradient(ellipse at 65% 38%,#32475c4d,transparent 68%),radial-gradient(#72859b47 1px,transparent 1px);background-size:auto,20px 20px;border:1px solid var(--line);border-radius:18px;overflow:hidden}.art{height:clamp(285px,44vh,540px)}.art svg,.board svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}.art svg:active,.board svg:active{cursor:grabbing}svg text{font-family:Georgia,serif;font-style:italic;paint-order:stroke;stroke:#1a293a;stroke-width:4px;stroke-linejoin:round}.art-label{position:absolute;bottom:14px;left:18px;color:var(--muted);font-size:.88rem;pointer-events:none}.choices{margin-top:clamp(30px,6vh,70px);display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.choice{text-decoration:none;padding:20px 20px 22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:11px;transition:background .18s}.choice:hover{background:#202d3c}.choice small,.eyebrow{color:var(--muted);font-size:.9rem}.choice strong{font-size:clamp(1rem,1.45vw,1.45rem);font-weight:650}.choice b{font:italic 1.4rem Georgia,serif;color:var(--lime);margin-left:auto}.choice>span{display:flex;align-items:center;gap:12px}.deck{padding:clamp(18px,3.5vh,38px) 0 18px}.decktop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.decktop h1{font-size:clamp(1.35rem,2.7vw,2.8rem);margin:.35rem 0 0;line-height:1.25}.layout{display:grid;grid-template-columns:1.07fr 1fr;gap:clamp(20px,3vw,55px);align-items:center}.board{height:clamp(320px,54vh,680px)}.board-tools{position:absolute;right:12px;bottom:12px;display:flex;gap:5px}.board-tools button{background:#16212f;font:1.15rem sans-serif;width:35px;height:35px;padding:0}.copy{padding:5px 0}.copy h2{font-size:clamp(1.45rem,2.3vw,2.3rem);line-height:1.32;margin:.55rem 0 1rem}.copy p{font-size:clamp(1.05rem,1.42vw,1.55rem);line-height:1.6;margin:0 0 .8em}.copy .formula{color:var(--lime);border-left:3px solid var(--lime);padding:.45em .75em;background:#c2d89908;font-size:clamp(1.15rem,1.7vw,1.8rem);font-weight:650;line-height:1.45}.controls{border-top:1px solid var(--line);padding-top:16px;margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:10px}.stepnav{display:flex;gap:5px}.stepnav button{position:relative;width:26px;padding:0;height:34px;border:0}.stepnav button:after{content:'';display:block;border-radius:2px;height:4px;background:var(--line)}.stepnav button.past:after{background:#819770}.stepnav button[aria-current=true]:after{background:var(--lime)}.keyhint{color:var(--muted);font-size:.85rem}.ending{padding:9vh 0}.ending h1{font-size:clamp(2.4rem,5vw,5rem);margin:.2em 0}.ending li{font-size:clamp(1.1rem,2vw,1.8rem);margin:1em 0}.ending li::marker{color:var(--lime)}.ending button{margin-top:1rem}[hidden]{display:none!important}
+*{box-sizing:border-box}body{margin:0}button,a{font:inherit;color:inherit}button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:.65rem .95rem;cursor:pointer}button:hover,a:hover{color:var(--lime)}button:focus-visible,a:focus-visible,svg:focus-visible{outline:3px solid var(--blue);outline-offset:4px}button.primary{background:var(--lime);border-color:var(--lime);color:#172415;font-weight:700}.wrap{width:min(1480px,93%);margin:auto}header{min-height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:700;text-decoration:none;display:flex;align-items:center;gap:12px}.brand svg{width:32px;color:var(--lime)}header button{font-size:.88rem}.home{padding:clamp(28px,5vh,70px) 0 32px}.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:5%;align-items:center}.kicker{color:var(--lime);font-size:.92rem;font-weight:700;margin:0 0 1rem}.hero h1{font-size:clamp(3.6rem,6.8vw,7.6rem);letter-spacing:-.06em;line-height:1.12;margin:0}.hero h1 span{color:var(--lime)}.art,.board{position:relative;isolation:isolate;background-color:var(--panel);background-image:radial-gradient(ellipse at 65% 38%,#32475c4d,transparent 68%),radial-gradient(#72859b47 1px,transparent 1px);background-size:auto,20px 20px;border:1px solid var(--line);border-radius:18px;overflow:hidden}.art{height:clamp(285px,44vh,540px)}.art svg,.board svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}.art svg:active,.board svg:active{cursor:grabbing}svg text{font-family:Georgia,serif;font-style:italic;paint-order:stroke;stroke:#1a293a;stroke-width:4px;stroke-linejoin:round}.art-label{position:absolute;bottom:14px;left:18px;color:var(--muted);font-size:.88rem;pointer-events:none}.choices{margin-top:clamp(30px,6vh,70px);display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.choice{text-decoration:none;padding:20px 20px 22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:11px;transition:background .18s}.choice:hover{background:#202d3c}.choice small,.eyebrow{color:var(--muted);font-size:.9rem}.choice strong{font-size:clamp(1rem,1.45vw,1.45rem);font-weight:650}.choice b{font:italic 1.4rem Georgia,serif;color:var(--lime);margin-left:auto}.choice>span{display:flex;align-items:center;gap:12px}.deck{padding:clamp(18px,3.5vh,38px) 0 18px}.decktop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}.decktop h1{font-size:clamp(1.35rem,2.7vw,2.8rem);margin:.35rem 0 0;line-height:1.25}.layout{display:grid;grid-template-columns:1.07fr 1fr;gap:clamp(20px,3vw,55px);align-items:center}.board{height:clamp(320px,54vh,680px)}.board-tools{position:absolute;right:12px;bottom:12px;display:flex;gap:5px}.board-tools button{background:#16212f;font:1.15rem sans-serif;width:35px;height:35px;padding:0}.copy{padding:5px 0}.copy h2{font-size:clamp(1.45rem,2.3vw,2.3rem);line-height:1.32;margin:.55rem 0 1rem}.copy p{font-size:clamp(1.05rem,1.42vw,1.55rem);line-height:1.6;margin:0 0 .8em}.copy .formula{color:var(--lime);border-left:3px solid var(--lime);padding:.45em .75em;background:#c2d89908;font-size:clamp(1.15rem,1.7vw,1.8rem);font-weight:650;line-height:1.45}.controls{border-top:1px solid var(--line);padding-top:16px;margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:10px}.stepnav{display:flex;gap:5px}.stepnav button{position:relative;width:26px;padding:0;height:34px;border:0}.stepnav button:after{content:'';display:block;border-radius:2px;height:4px;background:var(--line)}.stepnav button.past:after{background:#819770}.stepnav button[aria-current=true]:after{background:var(--lime)}.keyhint{color:var(--muted);font-size:.85rem}[hidden]{display:none!important}
 @media(min-width:1350px){.copy p{font-size:clamp(1.3rem,1.55vw,1.85rem)}}
 @media(max-width:800px){.wrap{width:92%}.hero,.layout{grid-template-columns:1fr}.hero{gap:22px}.hero h1{font-size:clamp(3.1rem,10vw,5.5rem)}.hero h1 br{display:none}.art{height:250px}.choices{grid-template-columns:1fr;gap:0}.choice{padding:14px 3px}.decktop{margin-bottom:12px}.board{height:clamp(240px,38vh,410px)}.layout{gap:16px}.controls{flex-wrap:wrap}.keyhint{display:none}header{min-height:58px}.copy p{line-height:1.55}.board-tools{bottom:6px;right:6px}}
 @media(max-width:400px){.controls button{font-size:.86rem}.stepnav{gap:1px}.stepnav button{width:16px}.hero h1{letter-spacing:-.04em}.brand{gap:5px}}
 
 .home .hero{background:#eff1e7;color:#172a31;border-radius:18px;padding:clamp(24px,4.8vw,70px);gap:3%;grid-template-columns:1.05fr 1fr;position:relative}
 .home .kicker{color:#376355;letter-spacing:.04em}
-.home .hero h1{font-size:clamp(2.7rem,5.3vw,6rem);line-height:1.17;letter-spacing:-.045em}
-.home .hero h1 span{color:#31695d}
-.home .intro{color:#3d5154;font-size:clamp(1.05rem,1.5vw,1.45rem);max-width:26em}
+.home .hero h1{font-size:clamp(1.8rem,4.05vw,5.1rem);line-height:1.17;letter-spacing:-.045em}
+
+.participants{margin:1.4rem 0 1.65rem}
+.participants p{font-size:.9rem;color:#376355;font-weight:700;margin:0 0 .48rem}
+.participants ul{list-style:none;padding:0;margin:0;line-height:1.65;font-size:clamp(1rem,1.46vw,1.4rem)}
+.art,.board,.art svg text,.board svg text{-webkit-user-select:none;user-select:none}
+.art svg text,.board svg text{pointer-events:none}
 .home .primary{background:#183c35;border-color:#183c35;color:#f5f7ed}
 .home .art{border-radius:50% 50% 12px 12px;background-color:#203448;height:clamp(280px,43vh,520px)}
-.home .art-label{left:0;right:0;text-align:center;font-size:.8rem}
+.home .art-label{top:18px;bottom:auto;left:0;right:0;text-align:center;font-size:.8rem}
 .thanks{min-height:calc(100svh - 78px);display:grid;align-content:center;justify-items:center;text-align:center;gap:22px;padding:40px 0}
 .thanks h1{margin:0;line-height:1.25;font-size:clamp(2.1rem,6.6vw,7rem);letter-spacing:-.04em}
 .thanks h1 span{display:block;color:var(--lime)}
 .thanks svg{width:112px;height:76px}
 .thanks nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-@media(max-width:800px){.home .hero{grid-template-columns:1fr;gap:26px}.home .hero h1 br{display:block}.home .art{height:235px;border-radius:120px 120px 12px 12px}.home .hero h1{font-size:clamp(2.1rem,7vw,3.7rem)}}
+@media(max-width:800px){.home .hero{grid-template-columns:1fr;gap:26px}.home .hero h1 br{display:block}.home .art{height:235px;border-radius:120px 120px 12px 12px}.home .hero h1{font-size:clamp(1.65rem,6.3vw,3.7rem)}}
 </style>
 </head><body><div class="wrap"><header><a class="brand" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 31 18 3 36 29 21 36 4 31 18 3 21 36 36 29 4 31" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>სტერეომეტრია</a><button id="fullscreen" type="button">სრული ეკრანი</button></header>
-<main><section class="home" id="home"><div class="hero"><div><p class="kicker">მათემატიკის პრეზენტაცია</p><h1>სივრცული<br> <span>გეომეტრია</span></h1><p class="intro">რა აკავშირებს ტეტრაედრის წიბოების შუა წერტილებს? კვლევა ამ კითხვით დავიწყოთ.</p><button class="primary" id="start">პრეზენტაციის დაწყება</button></div><div class="art"><svg id="coverFig" viewBox="0 0 600 440" aria-label="ტეტრაედრი, წიბოების შუა წერტილები და მათზე გამავალი სფერო" role="img"></svg><span class="art-label">გადაათრიეთ მოდელის დასატრიალებლად</span></div></div><nav class="choices" id="choices" aria-label="ამოცანები"></nav></section>
-<section id="deck" class="deck" hidden><div class="decktop"><div><span id="which" class="eyebrow"></span><h1 id="title"></h1></div></div><div class="layout"><div class="board"><svg id="figure" viewBox="0 0 600 440" role="img" tabindex="0" aria-label="სივრცული ნახაზი; გადასატრიალებლად გადაათრიეთ ან გამოიყენეთ ისრები ნახაზზე ფოკუსის დროს"></svg><div class="board-tools"><button id="minus" aria-label="დაპატარავება" title="დაპატარავება">−</button><button id="plus" aria-label="გადიდება" title="გადიდება">+</button><button id="reset" aria-label="საწყისი ხედი" title="საწყისი ხედი">↺</button></div></div><article class="copy" aria-live="polite" id="copy"></article></div><nav class="controls" aria-label="პრეზენტაციის მართვა"><button id="back">უკან</button><div id="steps" class="stepnav"></div><span class="keyhint">კლავიატურა · ← →</span><button id="next" class="primary"></button></nav></section>
-<section class="ending" id="end" hidden><p class="kicker">შეჯამება</p><h1>სამი დამტკიცება</h1><ol><li>ორი მართკუთხედის საერთო დიაგონალმა სფეროს ცენტრი მოგვცა.</li><li>ცენტრალურმა სიმეტრიამ ექვსი სიბრტყის საერთო წერტილი გვაპოვნინა.</li><li>ორი სიბრტყის გადაკვეთის წრფეზე სამივე წერტილი აღმოჩნდა.</li></ol><button id="endBack">უკან</button> <button class="primary" id="finish">ბოლო სლაიდი</button></section>
+<main><section class="home" id="home"><div class="hero"><div><p class="kicker">მათემატიკის პრეზენტაცია</p><h1>სტერეომეტრია</h1>
+<div class="participants">
+  <p id="participantsLabel">მონაწილეები</p>
+  <ul aria-labelledby="participantsLabel">
+    <li>ალექსანდრე ფეიქრიშვილი</li>
+    <li>ნიკოლოზ სანიკიძე</li>
+    <li>მათე მშვიდობაძე</li>
+  </ul>
+</div><button class="primary" id="start">პრეზენტაციის დაწყება</button></div><div class="art"><svg id="coverFig" viewBox="0 0 600 440" aria-label="ტეტრაედრი, წიბოების შუა წერტილები და მათზე გამავალი სფერო" role="img"></svg><span class="art-label">გადაათრიეთ მოდელის დასატრიალებლად</span>
+<div class="board-tools">
+  <button type="button" data-zoom="minus" aria-label="დაპატარავება" title="დაპატარავება">−</button>
+  <button type="button" data-zoom="plus" aria-label="გადიდება" title="გადიდება">+</button>
+  <button type="button" data-zoom="reset" aria-label="საწყისი ხედი" title="საწყისი ხედი">↺</button>
+</div></div></div><nav class="choices" id="choices" aria-label="ამოცანები"></nav></section>
+<section id="deck" class="deck" hidden><div class="decktop"><div><span id="which" class="eyebrow"></span><h1 id="title"></h1></div></div><div class="layout"><div class="board"><svg id="figure" viewBox="0 0 600 440" role="img" tabindex="0" aria-label="სივრცული ნახაზი; გადასატრიალებლად გადაათრიეთ ან გამოიყენეთ ისრები ნახაზზე ფოკუსის დროს"></svg><div class="board-tools"><button id="minus" type="button" data-zoom="minus" aria-label="დაპატარავება" title="დაპატარავება">−</button><button id="plus" type="button" data-zoom="plus" aria-label="გადიდება" title="გადიდება">+</button><button id="reset" type="button" data-zoom="reset" aria-label="საწყისი ხედი" title="საწყისი ხედი">↺</button></div></div><article class="copy" aria-live="polite" id="copy"></article></div><nav class="controls" aria-label="პრეზენტაციის მართვა"><button id="back">უკან</button><div id="steps" class="stepnav"></div><span class="keyhint">კლავიატურა · ← →</span><button id="next" class="primary"></button></nav></section>
 <section id="thanks" class="thanks" aria-labelledby="thanksTitle" hidden>
 <svg viewBox="0 0 112 76" fill="none" aria-hidden="true"><path d="M8 58 49 7 104 54 55 69 8 58 104 54 M49 7 55 69" stroke="#91d7ff" stroke-width="1.5"/><circle cx="49" cy="7" r="4" fill="#cfed8b"/><circle cx="55" cy="69" r="3" fill="#cfed8b"/></svg>
 <h1 id="thanksTitle">მადლობა <span>ყურადღებისთვის</span></h1>
-<nav aria-label="დასასრულის ნავიგაცია"><button id="thanksBack">შეჯამებაზე დაბრუნება</button><button id="homeBtn">თავიდან დაწყება</button></nav></section></main></div>
+<nav aria-label="დასასრულის ნავიგაცია"><button id="thanksBack">უკან</button><button id="homeBtn">თავიდან დაწყება</button></nav></section></main></div>
 <script>
 'use strict';
 const tasks = [
@@ -82,7 +98,7 @@ let task=0,step=0,screen='home',yaw,pitch,zoom;
 const defaultAngles=[[-.73,.43],[-.52,.35],[-.67,.61]];
 function resetView(){[yaw,pitch]=defaultAngles[screen==='home'?0:task];zoom=1}
 function draw(){
- const cover=screen==='home'; if(screen==='end'||screen==='thanks')return;
+ const cover=screen==='home'; if(screen==='thanks')return;
  const index=cover?0:task,v=models[index],svg=$(cover?'coverFig':'figure');
  const center=[[-.18,0,.12],[0,-.05,0],[-.30,-.1,.25]][index],scale=[165,159,132][index]*zoom;
  const project=p=>{
@@ -157,26 +173,52 @@ function draw(){
  svg.innerHTML=out;
 }
 function go(t,s=0){location.hash='p'+(t+1)+'-'+s}
-function forward(){if(screen==='end')location.hash='thanks';else if(screen==='home')go(0);else if(screen==='deck'){if(step+1<tasks[task].pages.length)go(task,step+1);else if(task<2)go(task+1);else location.hash='end'}}
-function previous(){if(screen==='thanks')location.hash='end';else if(screen==='end')go(2,4);else if(screen==='deck'){if(step>0)go(task,step-1);else if(task>0)go(task-1,tasks[task-1].pages.length-1);else location.hash='home'}}
+function forward() {
+ if (screen === 'home') {
+  go(0);
+  return;
+ }
+ if (screen !== 'deck') return;
+ if (step + 1 < tasks[task].pages.length) go(task, step + 1);
+ else if (task + 1 < tasks.length) go(task + 1);
+ else location.hash = 'thanks';
+}
+function previous() {
+ if (screen === 'thanks') {
+  const lastTask = tasks.length - 1;
+  go(lastTask, tasks[lastTask].pages.length - 1);
+  return;
+ }
+ if (screen !== 'deck') return;
+ if (step > 0) go(task, step - 1);
+ else if (task > 0) go(task - 1, tasks[task - 1].pages.length - 1);
+ else location.hash = 'home';
+}
 function render(){
  const oldTask=task,oldScreen=screen,m=/^#p([1-3])-(\d+)$/.exec(location.hash);
- screen=location.hash==='#thanks'?'thanks':location.hash==='#end'?'end':m?'deck':'home';
+ screen=['#thanks','#end'].includes(location.hash)?'thanks':m?'deck':'home';
  if(screen==='deck'){task=Number(m[1])-1;step=Math.min(Number(m[2]),tasks[task].pages.length-1)}
  if(screen==='home'||oldTask!==task||oldScreen!==screen||!Number.isFinite(zoom))resetView();
- for(const id of ['home','deck','end','thanks'])$(id).hidden=id!==screen;
+ for(const id of ['home','deck','thanks'])$(id).hidden=id!==screen;
  if(screen==='deck'){
   const item=tasks[task],p=item.pages[step];
   $('title').textContent=item.title;$('which').textContent='ამოცანა '+(task+1)+' / 3';
   $('copy').innerHTML='<div class="kicker">'+(step?'დამტკიცება · ნაბიჯი '+step+' / '+(item.pages.length-1):'პირობა')+'</div><h2>'+p[0]+'</h2>'+p.slice(1).map((x,i)=>'<p'+(i===2?' class="formula"':'')+'>'+x+'</p>').join('');
   $('steps').replaceChildren(...item.pages.map((page,i)=>{const b=document.createElement('button');b.title=page[0];b.setAttribute('aria-label',page[0]);b.setAttribute('aria-current',String(i===step));b.classList.toggle('past',i<step);b.onclick=()=>go(task,i);return b}));
-  $('next').textContent=!step?'ამოხსნის ჩვენება':step===item.pages.length-1?(task===2?'შეჯამება':'შემდეგი ამოცანა'):'შემდეგი ნაბიჯი';
+  $('next').textContent=!step?'ამოხსნის ჩვენება':step===item.pages.length-1?(task===tasks.length-1?'ბოლო სლაიდი':'შემდეგი ამოცანა'):'შემდეგი ნაბიჯი';
  }
  draw();window.scrollTo(0,0);
 }
 $('choices').innerHTML=tasks.map((t,i)=>'<a class="choice" href="#p'+(i+1)+'-0"><span><small>ამოცანა '+(i+1)+'</small><b aria-hidden="true">'+t.symbol+'</b></span><strong>'+t.title+'</strong></a>').join('');
-$('start').onclick=forward;$('next').onclick=forward;$('back').onclick=previous;$('endBack').onclick=previous;$('finish').onclick=forward;$('thanksBack').onclick=previous;$('homeBtn').onclick=()=>location.hash='home';
-$('minus').onclick=()=>{zoom=Math.max(.6,zoom/1.15);draw()};$('plus').onclick=()=>{zoom=Math.min(1.8,zoom*1.15);draw()};$('reset').onclick=()=>{resetView();draw()};
+$('start').onclick=forward;$('next').onclick=forward;$('back').onclick=previous;$('thanksBack').onclick=previous;$('homeBtn').onclick=()=>location.hash='home';
+for (const button of document.querySelectorAll('[data-zoom]')) {
+ button.onclick = () => {
+  if (button.dataset.zoom === 'reset') resetView();
+  else if (button.dataset.zoom === 'plus') zoom = Math.min(1.8, zoom * 1.15);
+  else zoom = Math.max(.6, zoom / 1.15);
+  draw();
+ };
+}
 for(const id of ['figure','coverFig']){
  const fig=$(id);let last=null;
  fig.onpointerdown=e=>{last=[e.clientX,e.clientY];fig.setPointerCapture(e.pointerId)};
